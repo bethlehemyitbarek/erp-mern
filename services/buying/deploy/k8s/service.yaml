@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: buying
+  labels: { app: buying }
+spec:
+  type: ClusterIP
+  selector: { app: buying }
+  ports:
+    - name: http
+      port: 8006
+      targetPort: 8006

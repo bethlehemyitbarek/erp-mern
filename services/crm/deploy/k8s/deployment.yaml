@@ -1,0 +1,34 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: crm
+  labels: { app: crm, tier: erp }
+spec:
+  replicas: 1
+  selector:
+    matchLabels: { app: crm }
+  template:
+    metadata:
+      labels: { app: crm }
+    spec:
+      containers:
+        - name: crm
+          image: erp-crm:latest
+          imagePullPolicy: IfNotPresent
+          ports: [{ containerPort: 8004 }]
+          envFrom:
+            - configMapRef: { name: crm-config }
+          env:
+            - name: JWT_SECRET
+              valueFrom: { secretKeyRef: { name: erp-secrets, key: jwt-secret } }
+          livenessProbe:
+            httpGet: { path: /health/live, port: 8004 }
+            initialDelaySeconds: 10
+            periodSeconds: 15
+          readinessProbe:
+            httpGet: { path: /health/ready, port: 8004 }
+            initialDelaySeconds: 5
+            periodSeconds: 10
+          resources:
+            requests: { cpu: 100m, memory: 128Mi }
+            limits: { cpu: 500m, memory: 512Mi }

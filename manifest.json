@@ -1,0 +1,5197 @@
+{
+ "Portal User": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "utilities"
+ },
+ "Rename Tool": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "utilities"
+ },
+ "Video": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "utilities"
+ },
+ "Video Settings": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "utilities"
+ },
+ "Call Log": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "telephony"
+ },
+ "Incoming Call Handling Schedule": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "telephony"
+ },
+ "Incoming Call Settings": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "telephony"
+ },
+ "Telephony Call Type": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "telephony"
+ },
+ "Voice Call Settings": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "telephony"
+ },
+ "Issue": {
+  "service": "support",
+  "port": 8012,
+  "module": "support"
+ },
+ "Issue Priority": {
+  "service": "support",
+  "port": 8012,
+  "module": "support"
+ },
+ "Issue Type": {
+  "service": "support",
+  "port": 8012,
+  "module": "support"
+ },
+ "Pause SLA On Status": {
+  "service": "support",
+  "port": 8012,
+  "module": "support"
+ },
+ "Service Day": {
+  "service": "support",
+  "port": 8012,
+  "module": "support"
+ },
+ "Service Level Agreement": {
+  "service": "support",
+  "port": 8012,
+  "module": "support"
+ },
+ "Service Level Priority": {
+  "service": "support",
+  "port": 8012,
+  "module": "support"
+ },
+ "SLA Fulfilled On Status": {
+  "service": "support",
+  "port": 8012,
+  "module": "support"
+ },
+ "Support Search Source": {
+  "service": "support",
+  "port": 8012,
+  "module": "support"
+ },
+ "Support Settings": {
+  "service": "support",
+  "port": 8012,
+  "module": "support"
+ },
+ "Warranty Claim": {
+  "service": "support",
+  "port": 8012,
+  "module": "support"
+ },
+ "Subcontracting BOM": {
+  "service": "buying",
+  "port": 8006,
+  "module": "subcontracting"
+ },
+ "Subcontracting Inward Order": {
+  "service": "buying",
+  "port": 8006,
+  "module": "subcontracting"
+ },
+ "Subcontracting Inward Order Item": {
+  "service": "buying",
+  "port": 8006,
+  "module": "subcontracting"
+ },
+ "Subcontracting Inward Order Received Item": {
+  "service": "buying",
+  "port": 8006,
+  "module": "subcontracting"
+ },
+ "Subcontracting Inward Order Secondary Item": {
+  "service": "buying",
+  "port": 8006,
+  "module": "subcontracting"
+ },
+ "Subcontracting Inward Order Service Item": {
+  "service": "buying",
+  "port": 8006,
+  "module": "subcontracting"
+ },
+ "Subcontracting Order": {
+  "service": "buying",
+  "port": 8006,
+  "module": "subcontracting"
+ },
+ "Subcontracting Order Item": {
+  "service": "buying",
+  "port": 8006,
+  "module": "subcontracting"
+ },
+ "Subcontracting Order Service Item": {
+  "service": "buying",
+  "port": 8006,
+  "module": "subcontracting"
+ },
+ "Subcontracting Order Supplied Item": {
+  "service": "buying",
+  "port": 8006,
+  "module": "subcontracting"
+ },
+ "Subcontracting Receipt": {
+  "service": "buying",
+  "port": 8006,
+  "module": "subcontracting"
+ },
+ "Subcontracting Receipt Item": {
+  "service": "buying",
+  "port": 8006,
+  "module": "subcontracting"
+ },
+ "Subcontracting Receipt Supplied Item": {
+  "service": "buying",
+  "port": 8006,
+  "module": "subcontracting"
+ },
+ "Batch": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Bin": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Company Restriction": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Customs Tariff Number": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Delivery Note": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Delivery Note Item": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Delivery Settings": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Delivery Stop": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Delivery Trip": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Inventory Dimension": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Item": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Item Alternative": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Item Attribute": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Item Attribute Value": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Item Barcode": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Item Customer Detail": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Item Default": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Item Lead Time": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Item Lead Time Supplier": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Item Manufacturer": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Item Price": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Item Quality Inspection Parameter": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Item Reorder": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Item Standard Cost": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Item Supplier": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Item Tax": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Item Variant": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Item Variant Attribute": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Item Variant Settings": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Item Website Specification": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Landed Cost Item": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Landed Cost Purchase Receipt": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Landed Cost Taxes and Charges": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Landed Cost Vendor Invoice": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Landed Cost Voucher": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Manufacturer": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Material Request": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Material Request Item": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Packed Item": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Packing Slip": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Packing Slip Item": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Pick List": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Pick List Item": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Price List": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Price List Country": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Purchase Receipt": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Purchase Receipt Item": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Putaway Rule": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Quality Inspection": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Quality Inspection Parameter": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Quality Inspection Parameter Group": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Quality Inspection Reading": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Quality Inspection Template": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Quick Stock Balance": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Repost Item Valuation": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Serial and Batch Bundle": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Serial and Batch Entry": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Serial No": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Shipment": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Shipment Delivery Note": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Shipment Parcel": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Shipment Parcel Template": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Stock Closing Balance": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Stock Closing Entry": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Stock Entry": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Stock Entry Detail": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Stock Entry Type": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Stock Ledger Entry": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Stock Reconciliation": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Stock Reconciliation Item": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Stock Reposting Settings": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Stock Reservation Entry": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Stock Settings": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "UOM Category": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "UOM Conversion Detail": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Variant Field": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Warehouse": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Warehouse Type": {
+  "service": "stock",
+  "port": 8007,
+  "module": "stock"
+ },
+ "Authorization Control": {
+  "service": "setup",
+  "port": 8003,
+  "module": "setup"
+ },
+ "Authorization Rule": {
+  "service": "setup",
+  "port": 8003,
+  "module": "setup"
+ },
+ "Branch": {
+  "service": "setup",
+  "port": 8003,
+  "module": "setup"
+ },
+ "Brand": {
+  "service": "setup",
+  "port": 8003,
+  "module": "setup"
+ },
+ "Company": {
+  "service": "setup",
+  "port": 8003,
+  "module": "setup"
+ },
+ "Currency Exchange": {
+  "service": "setup",
+  "port": 8003,
+  "module": "setup"
+ },
+ "Customer Group": {
+  "service": "setup",
+  "port": 8003,
+  "module": "setup"
+ },
+ "Department": {
+  "service": "setup",
+  "port": 8003,
+  "module": "setup"
+ },
+ "Designation": {
+  "service": "setup",
+  "port": 8003,
+  "module": "setup"
+ },
+ "Driver": {
+  "service": "setup",
+  "port": 8003,
+  "module": "setup"
+ },
+ "Driving License Category": {
+  "service": "setup",
+  "port": 8003,
+  "module": "setup"
+ },
+ "Email Digest": {
+  "service": "setup",
+  "port": 8003,
+  "module": "setup"
+ },
+ "Email Digest Recipient": {
+  "service": "setup",
+  "port": 8003,
+  "module": "setup"
+ },
+ "Employee": {
+  "service": "setup",
+  "port": 8003,
+  "module": "setup"
+ },
+ "Employee Education": {
+  "service": "setup",
+  "port": 8003,
+  "module": "setup"
+ },
+ "Employee External Work History": {
+  "service": "setup",
+  "port": 8003,
+  "module": "setup"
+ },
+ "Employee Group": {
+  "service": "setup",
+  "port": 8003,
+  "module": "setup"
+ },
+ "Employee Group Table": {
+  "service": "setup",
+  "port": 8003,
+  "module": "setup"
+ },
+ "Employee Internal Work History": {
+  "service": "setup",
+  "port": 8003,
+  "module": "setup"
+ },
+ "Global Defaults": {
+  "service": "setup",
+  "port": 8003,
+  "module": "setup"
+ },
+ "Holiday": {
+  "service": "setup",
+  "port": 8003,
+  "module": "setup"
+ },
+ "Holiday List": {
+  "service": "setup",
+  "port": 8003,
+  "module": "setup"
+ },
+ "Incoterm": {
+  "service": "setup",
+  "port": 8003,
+  "module": "setup"
+ },
+ "Item Group": {
+  "service": "setup",
+  "port": 8003,
+  "module": "setup"
+ },
+ "Party Type": {
+  "service": "setup",
+  "port": 8003,
+  "module": "setup"
+ },
+ "Quotation Lost Reason": {
+  "service": "setup",
+  "port": 8003,
+  "module": "setup"
+ },
+ "Quotation Lost Reason Detail": {
+  "service": "setup",
+  "port": 8003,
+  "module": "setup"
+ },
+ "Sales Partner": {
+  "service": "setup",
+  "port": 8003,
+  "module": "setup"
+ },
+ "Sales Person": {
+  "service": "setup",
+  "port": 8003,
+  "module": "setup"
+ },
+ "Supplier Group": {
+  "service": "setup",
+  "port": 8003,
+  "module": "setup"
+ },
+ "Target Detail": {
+  "service": "setup",
+  "port": 8003,
+  "module": "setup"
+ },
+ "Terms and Conditions": {
+  "service": "setup",
+  "port": 8003,
+  "module": "setup"
+ },
+ "Territory": {
+  "service": "setup",
+  "port": 8003,
+  "module": "setup"
+ },
+ "Transaction Deletion Record": {
+  "service": "setup",
+  "port": 8003,
+  "module": "setup"
+ },
+ "Transaction Deletion Record Item": {
+  "service": "setup",
+  "port": 8003,
+  "module": "setup"
+ },
+ "Transaction Deletion Record To Delete": {
+  "service": "setup",
+  "port": 8003,
+  "module": "setup"
+ },
+ "UOM": {
+  "service": "setup",
+  "port": 8003,
+  "module": "setup"
+ },
+ "UOM Conversion Factor": {
+  "service": "setup",
+  "port": 8003,
+  "module": "setup"
+ },
+ "Vehicle": {
+  "service": "setup",
+  "port": 8003,
+  "module": "setup"
+ },
+ "Website Item Group": {
+  "service": "setup",
+  "port": 8003,
+  "module": "setup"
+ },
+ "Customer": {
+  "service": "selling",
+  "port": 8005,
+  "module": "selling"
+ },
+ "Customer Credit Limit": {
+  "service": "selling",
+  "port": 8005,
+  "module": "selling"
+ },
+ "Delivery Schedule Item": {
+  "service": "selling",
+  "port": 8005,
+  "module": "selling"
+ },
+ "Industry Type": {
+  "service": "selling",
+  "port": 8005,
+  "module": "selling"
+ },
+ "Installation Note": {
+  "service": "selling",
+  "port": 8005,
+  "module": "selling"
+ },
+ "Installation Note Item": {
+  "service": "selling",
+  "port": 8005,
+  "module": "selling"
+ },
+ "Party Specific Item": {
+  "service": "selling",
+  "port": 8005,
+  "module": "selling"
+ },
+ "Product Bundle": {
+  "service": "selling",
+  "port": 8005,
+  "module": "selling"
+ },
+ "Product Bundle Item": {
+  "service": "selling",
+  "port": 8005,
+  "module": "selling"
+ },
+ "Proforma Invoice": {
+  "service": "selling",
+  "port": 8005,
+  "module": "selling"
+ },
+ "Proforma Invoice Item": {
+  "service": "selling",
+  "port": 8005,
+  "module": "selling"
+ },
+ "Quotation": {
+  "service": "selling",
+  "port": 8005,
+  "module": "selling"
+ },
+ "Quotation Item": {
+  "service": "selling",
+  "port": 8005,
+  "module": "selling"
+ },
+ "Sales Order": {
+  "service": "selling",
+  "port": 8005,
+  "module": "selling"
+ },
+ "Sales Order Item": {
+  "service": "selling",
+  "port": 8005,
+  "module": "selling"
+ },
+ "Sales Partner Type": {
+  "service": "selling",
+  "port": 8005,
+  "module": "selling"
+ },
+ "Sales Team": {
+  "service": "selling",
+  "port": 8005,
+  "module": "selling"
+ },
+ "Selling Settings": {
+  "service": "selling",
+  "port": 8005,
+  "module": "selling"
+ },
+ "SMS Center": {
+  "service": "selling",
+  "port": 8005,
+  "module": "selling"
+ },
+ "Supplier Number At Customer": {
+  "service": "selling",
+  "port": 8005,
+  "module": "selling"
+ },
+ "Import Supplier Invoice": {
+  "service": "setup",
+  "port": 8003,
+  "module": "regional"
+ },
+ "Lower Deduction Certificate": {
+  "service": "setup",
+  "port": 8003,
+  "module": "regional"
+ },
+ "South Africa VAT Settings": {
+  "service": "setup",
+  "port": 8003,
+  "module": "regional"
+ },
+ "UAE VAT Account": {
+  "service": "setup",
+  "port": 8003,
+  "module": "regional"
+ },
+ "UAE VAT Settings": {
+  "service": "setup",
+  "port": 8003,
+  "module": "regional"
+ },
+ "Non Conformance": {
+  "service": "quality",
+  "port": 8014,
+  "module": "quality_management"
+ },
+ "Quality Action": {
+  "service": "quality",
+  "port": 8014,
+  "module": "quality_management"
+ },
+ "Quality Action Resolution": {
+  "service": "quality",
+  "port": 8014,
+  "module": "quality_management"
+ },
+ "Quality Feedback": {
+  "service": "quality",
+  "port": 8014,
+  "module": "quality_management"
+ },
+ "Quality Feedback Parameter": {
+  "service": "quality",
+  "port": 8014,
+  "module": "quality_management"
+ },
+ "Quality Feedback Template": {
+  "service": "quality",
+  "port": 8014,
+  "module": "quality_management"
+ },
+ "Quality Feedback Template Parameter": {
+  "service": "quality",
+  "port": 8014,
+  "module": "quality_management"
+ },
+ "Quality Goal": {
+  "service": "quality",
+  "port": 8014,
+  "module": "quality_management"
+ },
+ "Quality Goal Objective": {
+  "service": "quality",
+  "port": 8014,
+  "module": "quality_management"
+ },
+ "Quality Meeting": {
+  "service": "quality",
+  "port": 8014,
+  "module": "quality_management"
+ },
+ "Quality Meeting Agenda": {
+  "service": "quality",
+  "port": 8014,
+  "module": "quality_management"
+ },
+ "Quality Meeting Minutes": {
+  "service": "quality",
+  "port": 8014,
+  "module": "quality_management"
+ },
+ "Quality Procedure": {
+  "service": "quality",
+  "port": 8014,
+  "module": "quality_management"
+ },
+ "Quality Procedure Process": {
+  "service": "quality",
+  "port": 8014,
+  "module": "quality_management"
+ },
+ "Quality Review": {
+  "service": "quality",
+  "port": 8014,
+  "module": "quality_management"
+ },
+ "Quality Review Objective": {
+  "service": "quality",
+  "port": 8014,
+  "module": "quality_management"
+ },
+ "Activity Cost": {
+  "service": "projects",
+  "port": 8011,
+  "module": "projects"
+ },
+ "Activity Type": {
+  "service": "projects",
+  "port": 8011,
+  "module": "projects"
+ },
+ "Dependent Task": {
+  "service": "projects",
+  "port": 8011,
+  "module": "projects"
+ },
+ "Project": {
+  "service": "projects",
+  "port": 8011,
+  "module": "projects"
+ },
+ "Projects Settings": {
+  "service": "projects",
+  "port": 8011,
+  "module": "projects"
+ },
+ "Project Template": {
+  "service": "projects",
+  "port": 8011,
+  "module": "projects"
+ },
+ "Project Template Task": {
+  "service": "projects",
+  "port": 8011,
+  "module": "projects"
+ },
+ "Project Type": {
+  "service": "projects",
+  "port": 8011,
+  "module": "projects"
+ },
+ "Project Update": {
+  "service": "projects",
+  "port": 8011,
+  "module": "projects"
+ },
+ "Project User": {
+  "service": "projects",
+  "port": 8011,
+  "module": "projects"
+ },
+ "Task": {
+  "service": "projects",
+  "port": 8011,
+  "module": "projects"
+ },
+ "Task Depends On": {
+  "service": "projects",
+  "port": 8011,
+  "module": "projects"
+ },
+ "Task Type": {
+  "service": "projects",
+  "port": 8011,
+  "module": "projects"
+ },
+ "Timesheet": {
+  "service": "projects",
+  "port": 8011,
+  "module": "projects"
+ },
+ "Timesheet Detail": {
+  "service": "projects",
+  "port": 8011,
+  "module": "projects"
+ },
+ "Website Attribute": {
+  "service": "portal",
+  "port": 8015,
+  "module": "portal"
+ },
+ "Website Filter Field": {
+  "service": "portal",
+  "port": 8015,
+  "module": "portal"
+ },
+ "Blanket Order": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "Blanket Order Item": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "BOM": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "BOM Creator": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "BOM Creator Item": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "BOM Creator Material": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "BOM Creator Operation": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "BOM Creator Secondary Item": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "BOM Explosion Item": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "BOM Item": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "BOM Operation": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "BOM Secondary Item": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "BOM Update Batch": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "BOM Update Log": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "BOM Update Tool": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "BOM Website Item": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "BOM Website Operation": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "Downtime Entry": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "Job Card": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "Job Card Item": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "Job Card Operation": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "Job Card Scheduled Time": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "Job Card Secondary Item": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "Job Card Time Log": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "Manufacturing Settings": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "Master Production Schedule": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "Master Production Schedule Item": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "Material Request Plan Item": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "Operation": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "Plant Floor": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "Production Plan": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "Production Plan Item": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "Production Plan Item Reference": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "Production Plan Material Request": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "Production Plan Material Request Warehouse": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "Production Plan Sales Order": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "Production Plan Schedule": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "Production Plan Sub Assembly Item": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "Routing": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "Sales Forecast": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "Sales Forecast Item": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "Sub Operation": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "Workstation": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "Workstation Cost": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "Workstation Operating Component": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "Workstation Operating Component Account": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "Workstation Type": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "Workstation Type Shape": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "Workstation Working Hour": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "Work Order": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "Work Order Additional Item": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "Work Order Item": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "Work Order Operation": {
+  "service": "manufacturing",
+  "port": 8010,
+  "module": "manufacturing"
+ },
+ "Maintenance Schedule": {
+  "service": "maintenance",
+  "port": 8013,
+  "module": "maintenance"
+ },
+ "Maintenance Schedule Detail": {
+  "service": "maintenance",
+  "port": 8013,
+  "module": "maintenance"
+ },
+ "Maintenance Schedule Item": {
+  "service": "maintenance",
+  "port": 8013,
+  "module": "maintenance"
+ },
+ "Maintenance Visit": {
+  "service": "maintenance",
+  "port": 8013,
+  "module": "maintenance"
+ },
+ "Maintenance Visit Purpose": {
+  "service": "maintenance",
+  "port": 8013,
+  "module": "maintenance"
+ },
+ "Plaid Settings": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "erpnext_integrations"
+ },
+ "Code List": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "edi"
+ },
+ "Common Code": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "edi"
+ },
+ "Appointment": {
+  "service": "crm",
+  "port": 8004,
+  "module": "crm"
+ },
+ "Appointment Booking Settings": {
+  "service": "crm",
+  "port": 8004,
+  "module": "crm"
+ },
+ "Appointment Booking Slots": {
+  "service": "crm",
+  "port": 8004,
+  "module": "crm"
+ },
+ "Availability Of Slots": {
+  "service": "crm",
+  "port": 8004,
+  "module": "crm"
+ },
+ "Campaign": {
+  "service": "crm",
+  "port": 8004,
+  "module": "crm"
+ },
+ "Campaign Email Schedule": {
+  "service": "crm",
+  "port": 8004,
+  "module": "crm"
+ },
+ "Competitor": {
+  "service": "crm",
+  "port": 8004,
+  "module": "crm"
+ },
+ "Competitor Detail": {
+  "service": "crm",
+  "port": 8004,
+  "module": "crm"
+ },
+ "Contract": {
+  "service": "crm",
+  "port": 8004,
+  "module": "crm"
+ },
+ "Contract Fulfilment Checklist": {
+  "service": "crm",
+  "port": 8004,
+  "module": "crm"
+ },
+ "Contract Template": {
+  "service": "crm",
+  "port": 8004,
+  "module": "crm"
+ },
+ "Contract Template Fulfilment Terms": {
+  "service": "crm",
+  "port": 8004,
+  "module": "crm"
+ },
+ "CRM Note": {
+  "service": "crm",
+  "port": 8004,
+  "module": "crm"
+ },
+ "CRM Settings": {
+  "service": "crm",
+  "port": 8004,
+  "module": "crm"
+ },
+ "Email Campaign": {
+  "service": "crm",
+  "port": 8004,
+  "module": "crm"
+ },
+ "Frappe CRM Allowed User": {
+  "service": "crm",
+  "port": 8004,
+  "module": "crm"
+ },
+ "Lead": {
+  "service": "crm",
+  "port": 8004,
+  "module": "crm"
+ },
+ "Lost Reason Detail": {
+  "service": "crm",
+  "port": 8004,
+  "module": "crm"
+ },
+ "Market Segment": {
+  "service": "crm",
+  "port": 8004,
+  "module": "crm"
+ },
+ "Opportunity": {
+  "service": "crm",
+  "port": 8004,
+  "module": "crm"
+ },
+ "Opportunity Item": {
+  "service": "crm",
+  "port": 8004,
+  "module": "crm"
+ },
+ "Opportunity Lost Reason": {
+  "service": "crm",
+  "port": 8004,
+  "module": "crm"
+ },
+ "Opportunity Lost Reason Detail": {
+  "service": "crm",
+  "port": 8004,
+  "module": "crm"
+ },
+ "Opportunity Type": {
+  "service": "crm",
+  "port": 8004,
+  "module": "crm"
+ },
+ "Prospect": {
+  "service": "crm",
+  "port": 8004,
+  "module": "crm"
+ },
+ "Prospect Lead": {
+  "service": "crm",
+  "port": 8004,
+  "module": "crm"
+ },
+ "Prospect Opportunity": {
+  "service": "crm",
+  "port": 8004,
+  "module": "crm"
+ },
+ "Sales Stage": {
+  "service": "crm",
+  "port": 8004,
+  "module": "crm"
+ },
+ "Communication Medium": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "communication"
+ },
+ "Communication Medium Timeslot": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "communication"
+ },
+ "Buying Settings": {
+  "service": "buying",
+  "port": 8006,
+  "module": "buying"
+ },
+ "Customer Number At Supplier": {
+  "service": "buying",
+  "port": 8006,
+  "module": "buying"
+ },
+ "Purchase Order": {
+  "service": "buying",
+  "port": 8006,
+  "module": "buying"
+ },
+ "Purchase Order Item": {
+  "service": "buying",
+  "port": 8006,
+  "module": "buying"
+ },
+ "Purchase Receipt Item Supplied": {
+  "service": "buying",
+  "port": 8006,
+  "module": "buying"
+ },
+ "Request for Quotation": {
+  "service": "buying",
+  "port": 8006,
+  "module": "buying"
+ },
+ "Request for Quotation Item": {
+  "service": "buying",
+  "port": 8006,
+  "module": "buying"
+ },
+ "Request for Quotation Supplier": {
+  "service": "buying",
+  "port": 8006,
+  "module": "buying"
+ },
+ "Supplier": {
+  "service": "buying",
+  "port": 8006,
+  "module": "buying"
+ },
+ "Supplier Quotation": {
+  "service": "buying",
+  "port": 8006,
+  "module": "buying"
+ },
+ "Supplier Quotation Item": {
+  "service": "buying",
+  "port": 8006,
+  "module": "buying"
+ },
+ "Supplier Scorecard": {
+  "service": "buying",
+  "port": 8006,
+  "module": "buying"
+ },
+ "Supplier Scorecard Criteria": {
+  "service": "buying",
+  "port": 8006,
+  "module": "buying"
+ },
+ "Supplier Scorecard Period": {
+  "service": "buying",
+  "port": 8006,
+  "module": "buying"
+ },
+ "Supplier Scorecard Scoring Criteria": {
+  "service": "buying",
+  "port": 8006,
+  "module": "buying"
+ },
+ "Supplier Scorecard Scoring Standing": {
+  "service": "buying",
+  "port": 8006,
+  "module": "buying"
+ },
+ "Supplier Scorecard Scoring Variable": {
+  "service": "buying",
+  "port": 8006,
+  "module": "buying"
+ },
+ "Supplier Scorecard Standing": {
+  "service": "buying",
+  "port": 8006,
+  "module": "buying"
+ },
+ "Supplier Scorecard Variable": {
+  "service": "buying",
+  "port": 8006,
+  "module": "buying"
+ },
+ "Bulk Transaction Log": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "bulk_transaction"
+ },
+ "Bulk Transaction Log Detail": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "bulk_transaction"
+ },
+ "Asset": {
+  "service": "assets",
+  "port": 8009,
+  "module": "assets"
+ },
+ "Asset Activity": {
+  "service": "assets",
+  "port": 8009,
+  "module": "assets"
+ },
+ "Asset Capitalization": {
+  "service": "assets",
+  "port": 8009,
+  "module": "assets"
+ },
+ "Asset Capitalization Asset Item": {
+  "service": "assets",
+  "port": 8009,
+  "module": "assets"
+ },
+ "Asset Capitalization Service Item": {
+  "service": "assets",
+  "port": 8009,
+  "module": "assets"
+ },
+ "Asset Capitalization Stock Item": {
+  "service": "assets",
+  "port": 8009,
+  "module": "assets"
+ },
+ "Asset Category": {
+  "service": "assets",
+  "port": 8009,
+  "module": "assets"
+ },
+ "Asset Category Account": {
+  "service": "assets",
+  "port": 8009,
+  "module": "assets"
+ },
+ "Asset Depreciation Schedule": {
+  "service": "assets",
+  "port": 8009,
+  "module": "assets"
+ },
+ "Asset Finance Book": {
+  "service": "assets",
+  "port": 8009,
+  "module": "assets"
+ },
+ "Asset Maintenance": {
+  "service": "assets",
+  "port": 8009,
+  "module": "assets"
+ },
+ "Asset Maintenance Log": {
+  "service": "assets",
+  "port": 8009,
+  "module": "assets"
+ },
+ "Asset Maintenance Task": {
+  "service": "assets",
+  "port": 8009,
+  "module": "assets"
+ },
+ "Asset Maintenance Team": {
+  "service": "assets",
+  "port": 8009,
+  "module": "assets"
+ },
+ "Asset Movement": {
+  "service": "assets",
+  "port": 8009,
+  "module": "assets"
+ },
+ "Asset Movement Item": {
+  "service": "assets",
+  "port": 8009,
+  "module": "assets"
+ },
+ "Asset Repair": {
+  "service": "assets",
+  "port": 8009,
+  "module": "assets"
+ },
+ "Asset Repair Consumed Item": {
+  "service": "assets",
+  "port": 8009,
+  "module": "assets"
+ },
+ "Asset Repair Purchase Invoice": {
+  "service": "assets",
+  "port": 8009,
+  "module": "assets"
+ },
+ "Asset Shift Allocation": {
+  "service": "assets",
+  "port": 8009,
+  "module": "assets"
+ },
+ "Asset Shift Factor": {
+  "service": "assets",
+  "port": 8009,
+  "module": "assets"
+ },
+ "Asset Value Adjustment": {
+  "service": "assets",
+  "port": 8009,
+  "module": "assets"
+ },
+ "Depreciation Schedule": {
+  "service": "assets",
+  "port": 8009,
+  "module": "assets"
+ },
+ "Linked Location": {
+  "service": "assets",
+  "port": 8009,
+  "module": "assets"
+ },
+ "Location": {
+  "service": "assets",
+  "port": 8009,
+  "module": "assets"
+ },
+ "Maintenance Team Member": {
+  "service": "assets",
+  "port": 8009,
+  "module": "assets"
+ },
+ "Account": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Accounting Dimension": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Accounting Dimension Detail": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Accounting Dimension Filter": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Accounting Period": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Accounts Settings": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Account Category": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Account Closing Balance": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Advance Payment Ledger Entry": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Advance Taxes and Charges": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Allowed Dimension": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Allowed To Transact With": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Applicable On Account": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Bank": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Bank Account": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Bank Account Balance": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Bank Account Subtype": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Bank Account Type": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Bank Clearance": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Bank Clearance Detail": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Bank Guarantee": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Bank Reconciliation Tool": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Bank Statement Import": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Bank Statement Import Log": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Bank Statement Import Log Column Map": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Bank Transaction": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Bank Transaction Mapping": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Bank Transaction Payments": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Bank Transaction Rule": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Bank Transaction Rule Accounts": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Bank Transaction Rule Description Conditions": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Bisect Accounting Statements": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Bisect Nodes": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Budget": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Budget Account": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Budget Distribution": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Campaign Item": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Cashier Closing": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Cashier Closing Payments": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Chart of Accounts Importer": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Cheque Print Template": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Closed Document": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Cost Center": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Cost Center Allocation": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Cost Center Allocation Percentage": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Coupon Code": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Currency Exchange Settings": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Currency Exchange Settings Details": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Currency Exchange Settings Result": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Customer Group Item": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Customer Item": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Discounted Invoice": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Dunning": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Dunning Letter Text": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Dunning Type": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Exchange Rate Revaluation": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Exchange Rate Revaluation Account": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Finance Book": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Financial Report Row": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Financial Report Template": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Fiscal Year": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Fiscal Year Company": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "GL Entry": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Invoice Discounting": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Item Tax Template": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Item Tax Template Detail": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Item Wise Tax Detail": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Journal Entry": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Journal Entry Account": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Journal Entry Template": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Journal Entry Template Account": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Ledger Health": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Ledger Health Monitor": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Ledger Health Monitor Company": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Ledger Merge": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Ledger Merge Accounts": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Loyalty Point Entry": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Loyalty Point Entry Redemption": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Loyalty Program": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Loyalty Program Collection": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Mode of Payment": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Mode of Payment Account": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Monthly Distribution": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Monthly Distribution Percentage": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Opening Invoice Creation Tool": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Opening Invoice Creation Tool Item": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Overdue Payment": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Party Account": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Party Link": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Payment Entry": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Payment Entry Deduction": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Payment Entry Reference": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Payment Ledger Entry": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Payment Order": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Payment Order Reference": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Payment Reconciliation": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Payment Reconciliation Allocation": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Payment Reconciliation Invoice": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Payment Reconciliation Payment": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Payment Reference": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Payment Request": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Payment Schedule": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Payment Term": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Payment Terms Template": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Payment Terms Template Detail": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Pegged Currencies": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Pegged Currency Details": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Period Closing Voucher": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "POS Closing Entry": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "POS Closing Entry Detail": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "POS Closing Entry Taxes": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "POS Customer Group": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "POS Field": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "POS Invoice": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "POS Invoice Item": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "POS Invoice Merge Log": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "POS Invoice Reference": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "POS Item Group": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "POS Opening Entry": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "POS Opening Entry Detail": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "POS Payment Method": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "POS Profile": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "POS Profile User": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "POS Search Fields": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "POS Settings": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Pricing Rule": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Pricing Rule Brand": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Pricing Rule Detail": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Pricing Rule Item Code": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Pricing Rule Item Group": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Process Deferred Accounting": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Process Payment Reconciliation": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Process Payment Reconciliation Log": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Process Payment Reconciliation Log Allocations": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Process Period Closing Voucher": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Process Period Closing Voucher Detail": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Process Statement Of Accounts": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Process Statement Of Accounts CC": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Process Statement Of Accounts Customer": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Process Subscription": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Promotional Scheme": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Promotional Scheme Price Discount": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Promotional Scheme Product Discount": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "PSOA Cost Center": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "PSOA Project": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Purchase Invoice": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Purchase Invoice Advance": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Purchase Invoice Item": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Purchase Taxes and Charges": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Purchase Taxes and Charges Template": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Repost Accounting Ledger": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Repost Accounting Ledger Items": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Repost Allowed Types": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Repost Payment Ledger": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Repost Payment Ledger Items": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Sales Invoice": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Sales Invoice Advance": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Sales Invoice Item": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Sales Invoice Payment": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Sales Invoice Reference": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Sales Invoice Timesheet": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Sales Partner Item": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Sales Taxes and Charges": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Sales Taxes and Charges Template": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Shareholder": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Share Balance": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Share Transfer": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Share Type": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Shipping Rule": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Shipping Rule Condition": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Shipping Rule Country": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "South Africa VAT Account": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Subscription": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Subscription Invoice": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Subscription Plan": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Subscription Plan Detail": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Subscription Settings": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Supplier Group Item": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Supplier Item": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Tax Category": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Tax Rule": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Tax Withholding Account": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Tax Withholding Category": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Tax Withholding Entry": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Tax Withholding Group": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Tax Withholding Rate": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Territory Item": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Transaction Deletion Record Details": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Unreconcile Payment": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Unreconcile Payment Entries": {
+  "service": "accounts",
+  "port": 8008,
+  "module": "accounts"
+ },
+ "Workflow": {
+  "service": "core",
+  "port": 8002,
+  "module": "workflow"
+ },
+ "Workflow Action": {
+  "service": "core",
+  "port": 8002,
+  "module": "workflow"
+ },
+ "Workflow Action Master": {
+  "service": "core",
+  "port": 8002,
+  "module": "workflow"
+ },
+ "Workflow Action Permitted Role": {
+  "service": "core",
+  "port": 8002,
+  "module": "workflow"
+ },
+ "Workflow Condition": {
+  "service": "core",
+  "port": 8002,
+  "module": "workflow"
+ },
+ "Workflow Document State": {
+  "service": "core",
+  "port": 8002,
+  "module": "workflow"
+ },
+ "Workflow State": {
+  "service": "core",
+  "port": 8002,
+  "module": "workflow"
+ },
+ "Workflow Transition": {
+  "service": "core",
+  "port": 8002,
+  "module": "workflow"
+ },
+ "Workflow Transition Task": {
+  "service": "core",
+  "port": 8002,
+  "module": "workflow"
+ },
+ "Workflow Transition Tasks": {
+  "service": "core",
+  "port": 8002,
+  "module": "workflow"
+ },
+ "About Us Settings": {
+  "service": "portal",
+  "port": 8015,
+  "module": "website"
+ },
+ "About Us Team Member": {
+  "service": "portal",
+  "port": 8015,
+  "module": "website"
+ },
+ "Color": {
+  "service": "portal",
+  "port": 8015,
+  "module": "website"
+ },
+ "Company History": {
+  "service": "portal",
+  "port": 8015,
+  "module": "website"
+ },
+ "Contact Us Settings": {
+  "service": "portal",
+  "port": 8015,
+  "module": "website"
+ },
+ "Discussion Reply": {
+  "service": "portal",
+  "port": 8015,
+  "module": "website"
+ },
+ "Discussion Topic": {
+  "service": "portal",
+  "port": 8015,
+  "module": "website"
+ },
+ "Help Article": {
+  "service": "portal",
+  "port": 8015,
+  "module": "website"
+ },
+ "Help Category": {
+  "service": "portal",
+  "port": 8015,
+  "module": "website"
+ },
+ "Personal Data Deletion Request": {
+  "service": "portal",
+  "port": 8015,
+  "module": "website"
+ },
+ "Personal Data Deletion Step": {
+  "service": "portal",
+  "port": 8015,
+  "module": "website"
+ },
+ "Personal Data Download Request": {
+  "service": "portal",
+  "port": 8015,
+  "module": "website"
+ },
+ "Social Link Settings": {
+  "service": "portal",
+  "port": 8015,
+  "module": "website"
+ },
+ "Top Bar Item": {
+  "service": "portal",
+  "port": 8015,
+  "module": "website"
+ },
+ "UTM Campaign": {
+  "service": "portal",
+  "port": 8015,
+  "module": "website"
+ },
+ "UTM Medium": {
+  "service": "portal",
+  "port": 8015,
+  "module": "website"
+ },
+ "UTM Source": {
+  "service": "portal",
+  "port": 8015,
+  "module": "website"
+ },
+ "Website Meta Tag": {
+  "service": "portal",
+  "port": 8015,
+  "module": "website"
+ },
+ "Website Route Meta": {
+  "service": "portal",
+  "port": 8015,
+  "module": "website"
+ },
+ "Website Route Redirect": {
+  "service": "portal",
+  "port": 8015,
+  "module": "website"
+ },
+ "Website Script": {
+  "service": "portal",
+  "port": 8015,
+  "module": "website"
+ },
+ "Website Settings": {
+  "service": "portal",
+  "port": 8015,
+  "module": "website"
+ },
+ "Website Sidebar": {
+  "service": "portal",
+  "port": 8015,
+  "module": "website"
+ },
+ "Website Sidebar Item": {
+  "service": "portal",
+  "port": 8015,
+  "module": "website"
+ },
+ "Website Slideshow": {
+  "service": "portal",
+  "port": 8015,
+  "module": "website"
+ },
+ "Website Slideshow Item": {
+  "service": "portal",
+  "port": 8015,
+  "module": "website"
+ },
+ "Website Theme": {
+  "service": "portal",
+  "port": 8015,
+  "module": "website"
+ },
+ "Website Theme Ignore App": {
+  "service": "portal",
+  "port": 8015,
+  "module": "website"
+ },
+ "Web Form": {
+  "service": "portal",
+  "port": 8015,
+  "module": "website"
+ },
+ "Web Form Field": {
+  "service": "portal",
+  "port": 8015,
+  "module": "website"
+ },
+ "Web Form List Column": {
+  "service": "portal",
+  "port": 8015,
+  "module": "website"
+ },
+ "Web Form Request": {
+  "service": "portal",
+  "port": 8015,
+  "module": "website"
+ },
+ "Web Page": {
+  "service": "portal",
+  "port": 8015,
+  "module": "website"
+ },
+ "Web Page Block": {
+  "service": "portal",
+  "port": 8015,
+  "module": "website"
+ },
+ "Web Page View": {
+  "service": "portal",
+  "port": 8015,
+  "module": "website"
+ },
+ "Web Template": {
+  "service": "portal",
+  "port": 8015,
+  "module": "website"
+ },
+ "Web Template Field": {
+  "service": "portal",
+  "port": 8015,
+  "module": "website"
+ },
+ "Studio App": {
+  "service": "core",
+  "port": 8002,
+  "module": "studio"
+ },
+ "Studio App File": {
+  "service": "core",
+  "port": 8002,
+  "module": "studio"
+ },
+ "Studio Component": {
+  "service": "core",
+  "port": 8002,
+  "module": "studio"
+ },
+ "Studio Component Input": {
+  "service": "core",
+  "port": 8002,
+  "module": "studio"
+ },
+ "Studio Page": {
+  "service": "core",
+  "port": 8002,
+  "module": "studio"
+ },
+ "Studio Page Resource": {
+  "service": "core",
+  "port": 8002,
+  "module": "studio"
+ },
+ "Studio Page Variable": {
+  "service": "core",
+  "port": 8002,
+  "module": "studio"
+ },
+ "Letter Head": {
+  "service": "core",
+  "port": 8002,
+  "module": "printing"
+ },
+ "Network Printer Settings": {
+  "service": "core",
+  "port": 8002,
+  "module": "printing"
+ },
+ "Print Format": {
+  "service": "core",
+  "port": 8002,
+  "module": "printing"
+ },
+ "Print Format Copy": {
+  "service": "core",
+  "port": 8002,
+  "module": "printing"
+ },
+ "Print Format Field Template": {
+  "service": "core",
+  "port": 8002,
+  "module": "printing"
+ },
+ "Print Format Snippet": {
+  "service": "core",
+  "port": 8002,
+  "module": "printing"
+ },
+ "Print Heading": {
+  "service": "core",
+  "port": 8002,
+  "module": "printing"
+ },
+ "Print Settings": {
+  "service": "core",
+  "port": 8002,
+  "module": "printing"
+ },
+ "Print Style": {
+  "service": "core",
+  "port": 8002,
+  "module": "printing"
+ },
+ "Connected App": {
+  "service": "identity",
+  "port": 8001,
+  "module": "integrations"
+ },
+ "Geolocation Settings": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "integrations"
+ },
+ "Google Calendar": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "integrations"
+ },
+ "Google Contacts": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "integrations"
+ },
+ "Google Settings": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "integrations"
+ },
+ "Integration Request": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "integrations"
+ },
+ "LDAP Group Mapping": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "integrations"
+ },
+ "LDAP Settings": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "integrations"
+ },
+ "Notification Webhook URL": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "integrations"
+ },
+ "OAuth Authorization Code": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "integrations"
+ },
+ "OAuth Bearer Token": {
+  "service": "identity",
+  "port": 8001,
+  "module": "integrations"
+ },
+ "OAuth Client": {
+  "service": "identity",
+  "port": 8001,
+  "module": "integrations"
+ },
+ "OAuth Client Role": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "integrations"
+ },
+ "OAuth Provider Settings": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "integrations"
+ },
+ "OAuth Scope": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "integrations"
+ },
+ "OAuth Settings": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "integrations"
+ },
+ "Push Notification Settings": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "integrations"
+ },
+ "Query Parameters": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "integrations"
+ },
+ "Social Login Key": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "integrations"
+ },
+ "Token Cache": {
+  "service": "identity",
+  "port": 8001,
+  "module": "integrations"
+ },
+ "Webhook": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "integrations"
+ },
+ "Webhook Data": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "integrations"
+ },
+ "Webhook Header": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "integrations"
+ },
+ "Webhook Request Log": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "integrations"
+ },
+ "Country": {
+  "service": "core",
+  "port": 8002,
+  "module": "geo"
+ },
+ "Currency": {
+  "service": "core",
+  "port": 8002,
+  "module": "geo"
+ },
+ "Flow Agent": {
+  "service": "core",
+  "port": 8002,
+  "module": "flow"
+ },
+ "Flow Agent Knowledge Base": {
+  "service": "core",
+  "port": 8002,
+  "module": "flow"
+ },
+ "Flow Agent Memory": {
+  "service": "core",
+  "port": 8002,
+  "module": "flow"
+ },
+ "Flow Agent Skill": {
+  "service": "core",
+  "port": 8002,
+  "module": "flow"
+ },
+ "Flow Agent Sub Agent": {
+  "service": "core",
+  "port": 8002,
+  "module": "flow"
+ },
+ "Flow Agent Tool": {
+  "service": "core",
+  "port": 8002,
+  "module": "flow"
+ },
+ "Flow Knowledge Base": {
+  "service": "core",
+  "port": 8002,
+  "module": "flow"
+ },
+ "Flow Knowledge Chunk": {
+  "service": "core",
+  "port": 8002,
+  "module": "flow"
+ },
+ "Flow Knowledge Settings": {
+  "service": "core",
+  "port": 8002,
+  "module": "flow"
+ },
+ "Flow Knowledge Source": {
+  "service": "core",
+  "port": 8002,
+  "module": "flow"
+ },
+ "Flow Model": {
+  "service": "core",
+  "port": 8002,
+  "module": "flow"
+ },
+ "Flow Provider": {
+  "service": "core",
+  "port": 8002,
+  "module": "flow"
+ },
+ "Flow Run": {
+  "service": "core",
+  "port": 8002,
+  "module": "flow"
+ },
+ "Flow Session": {
+  "service": "core",
+  "port": 8002,
+  "module": "flow"
+ },
+ "Flow Session Attachment": {
+  "service": "core",
+  "port": 8002,
+  "module": "flow"
+ },
+ "Flow Session Message": {
+  "service": "core",
+  "port": 8002,
+  "module": "flow"
+ },
+ "Flow Settings": {
+  "service": "core",
+  "port": 8002,
+  "module": "flow"
+ },
+ "Flow Skill": {
+  "service": "core",
+  "port": 8002,
+  "module": "flow"
+ },
+ "Flow Tool": {
+  "service": "core",
+  "port": 8002,
+  "module": "flow"
+ },
+ "Flow Trigger": {
+  "service": "core",
+  "port": 8002,
+  "module": "flow"
+ },
+ "Auto Email Report": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "email"
+ },
+ "Document Follow": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "email"
+ },
+ "Email Account": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "email"
+ },
+ "Email Domain": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "email"
+ },
+ "Email Flag Queue": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "email"
+ },
+ "Email Group": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "email"
+ },
+ "Email Group Member": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "email"
+ },
+ "Email Queue": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "email"
+ },
+ "Email Queue Recipient": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "email"
+ },
+ "Email Rule": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "email"
+ },
+ "Email Template": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "email"
+ },
+ "Email Unsubscribe": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "email"
+ },
+ "IMAP Folder": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "email"
+ },
+ "Notification": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "email"
+ },
+ "Notification Recipient": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "email"
+ },
+ "Reply To Address": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "email"
+ },
+ "Unhandled Email": {
+  "service": "integrations",
+  "port": 8016,
+  "module": "email"
+ },
+ "Bulk Update": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Calendar View": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Console Log": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Custom HTML Block": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Custom Sidebar": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Custom Workspace": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Dashboard": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Dashboard Chart": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Dashboard Chart Field": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Dashboard Chart Link": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Dashboard Chart Source": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Dashboard Settings": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Desktop Icon": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Desktop Layout": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Desktop Settings": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Dock": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Dock Item": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Document Template": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Event": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Event Notifications": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Event Participants": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Form Tour": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Form Tour Step": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Global Search DocType": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Global Search Settings": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Kanban Board": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Kanban Board Column": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Kanban Board Field": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Kanban Board Group Field": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "List Filter": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "List View Settings": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Module Onboarding": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Note": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Note Seen By": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Notification Log": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Notification Settings": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Notification Subscribed Document": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Notification Type": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Notification Type Preference": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Number Card": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Number Card Link": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Onboarding Permission": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Onboarding Step": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Onboarding Step Map": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Route History": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Sidebar": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Sidebar Allowed Item Type": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Sidebar Item": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Sidebar Item Type": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "System Console": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "System Health Report": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "System Health Report Errors": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "System Health Report Failing Jobs": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "System Health Report Queue": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "System Health Report Tables": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "System Health Report Workers": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Tag": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Tag App": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Tag Link": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "ToDo": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Workspace": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Workspace Chart": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Workspace Custom Block": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Workspace Link": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Workspace Number Card": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Workspace Quick List": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Workspace Shortcut": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Workspace Sidebar": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Workspace Sidebar Item": {
+  "service": "core",
+  "port": 8002,
+  "module": "desk"
+ },
+ "Client Script": {
+  "service": "core",
+  "port": 8002,
+  "module": "custom"
+ },
+ "Customize Form": {
+  "service": "core",
+  "port": 8002,
+  "module": "custom"
+ },
+ "Customize Form Field": {
+  "service": "core",
+  "port": 8002,
+  "module": "custom"
+ },
+ "Custom Field": {
+  "service": "core",
+  "port": 8002,
+  "module": "custom"
+ },
+ "Property Setter": {
+  "service": "core",
+  "port": 8002,
+  "module": "custom"
+ },
+ "Access Log": {
+  "service": "identity",
+  "port": 8001,
+  "module": "core"
+ },
+ "Activity Log": {
+  "service": "identity",
+  "port": 8001,
+  "module": "core"
+ },
+ "Amended Document Naming Settings": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "API Request Log": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Attachment Queue": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Audit Trail": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Background Task": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Block Module": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Comment": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Communication": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Communication Link": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Custom DocPerm": {
+  "service": "identity",
+  "port": 8001,
+  "module": "core"
+ },
+ "Custom Icon": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Custom Role": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Data Export": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Data Import": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Data Import Log": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Data Import Skipped Row": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Data Import Value Mapping": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "DefaultValue": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Deleted Document": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "DocField": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "DocPerm": {
+  "service": "identity",
+  "port": 8001,
+  "module": "core"
+ },
+ "DocShare": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "DocType": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "DocType Action": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "DocType Layout": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "DocType Layout Child Table": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "DocType Layout Field": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "DocType Link": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "DocType Settings Map": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "DocType Settings Map Item": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "DocType State": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Doctype To Sync": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Document Naming Rule": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Document Naming Rule Condition": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Document Naming Settings": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Document Share Key": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Domain": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Domain Settings": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "DuckDB Sync": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "DuckDB Sync Item": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Dynamic Link": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Error Log": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "File": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "File Blob": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Has Domain": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Has Role": {
+  "service": "identity",
+  "port": 8001,
+  "module": "core"
+ },
+ "Installed Application": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Installed Applications": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Language": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Logs To Clear": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Log Settings": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Log Setting User": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "MapReduce Job": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "MapReduce Task": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "MCP Access Role": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Module Def": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Module Profile": {
+  "service": "identity",
+  "port": 8001,
+  "module": "core"
+ },
+ "Navbar Item": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Navbar Settings": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Package": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Package Import": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Package Release": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Page": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Patch Log": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Permission Inspector": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Permission Log": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Permission Type": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Prepared Report": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Recorder": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Recorder Event": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Recorder Query": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Recorder Suggested Index": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Report": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Report Column": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Report Filter": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Role": {
+  "service": "identity",
+  "port": 8001,
+  "module": "core"
+ },
+ "Role Permission for Page and Report": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Role Profile": {
+  "service": "identity",
+  "port": 8001,
+  "module": "core"
+ },
+ "RQ Job": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "RQ Worker": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Scheduled Job Log": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Scheduled Job Type": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Scheduler Event": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Security Settings": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Security Settings Contact": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Security Settings Language": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Server Script": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Server Script Variable": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Session Default": {
+  "service": "identity",
+  "port": 8001,
+  "module": "core"
+ },
+ "Session Default Settings": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "SMS Log": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "SMS Parameter": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "SMS Settings": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Submission Queue": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Success Action": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "System Settings": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Translation": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "User": {
+  "service": "identity",
+  "port": 8001,
+  "module": "core"
+ },
+ "User Document Type": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "User Email": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "User Group": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "User Group Member": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "User Invitation": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "User Permission": {
+  "service": "identity",
+  "port": 8001,
+  "module": "core"
+ },
+ "User Role": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "User Role Profile": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "User Select Document Type": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "User Session Display": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "User Social Login": {
+  "service": "identity",
+  "port": 8001,
+  "module": "core"
+ },
+ "User Type": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "User Type Module": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "User Workspaces": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Version": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "View Log": {
+  "service": "core",
+  "port": 8002,
+  "module": "core"
+ },
+ "Address": {
+  "service": "core",
+  "port": 8002,
+  "module": "contacts"
+ },
+ "Address Template": {
+  "service": "core",
+  "port": 8002,
+  "module": "contacts"
+ },
+ "Contact": {
+  "service": "core",
+  "port": 8002,
+  "module": "contacts"
+ },
+ "Contact Email": {
+  "service": "core",
+  "port": 8002,
+  "module": "contacts"
+ },
+ "Contact Phone": {
+  "service": "core",
+  "port": 8002,
+  "module": "contacts"
+ },
+ "Gender": {
+  "service": "core",
+  "port": 8002,
+  "module": "contacts"
+ },
+ "Salutation": {
+  "service": "core",
+  "port": 8002,
+  "module": "contacts"
+ },
+ "Assignment Rule": {
+  "service": "core",
+  "port": 8002,
+  "module": "automation"
+ },
+ "Assignment Rule Day": {
+  "service": "core",
+  "port": 8002,
+  "module": "automation"
+ },
+ "Assignment Rule User": {
+  "service": "core",
+  "port": 8002,
+  "module": "automation"
+ },
+ "Automation Action": {
+  "service": "core",
+  "port": 8002,
+  "module": "automation"
+ },
+ "Automation Event Subscription": {
+  "service": "core",
+  "port": 8002,
+  "module": "automation"
+ },
+ "Automation Flow": {
+  "service": "core",
+  "port": 8002,
+  "module": "automation"
+ },
+ "Automation Run": {
+  "service": "core",
+  "port": 8002,
+  "module": "automation"
+ },
+ "Automation Run Step": {
+  "service": "core",
+  "port": 8002,
+  "module": "automation"
+ },
+ "Automation Settings": {
+  "service": "core",
+  "port": 8002,
+  "module": "automation"
+ },
+ "Automation Trigger Queue": {
+  "service": "core",
+  "port": 8002,
+  "module": "automation"
+ },
+ "Auto Repeat": {
+  "service": "core",
+  "port": 8002,
+  "module": "automation"
+ },
+ "Auto Repeat Day": {
+  "service": "core",
+  "port": 8002,
+  "module": "automation"
+ },
+ "Auto Repeat User": {
+  "service": "core",
+  "port": 8002,
+  "module": "automation"
+ },
+ "Milestone": {
+  "service": "core",
+  "port": 8002,
+  "module": "automation"
+ },
+ "Milestone Tracker": {
+  "service": "core",
+  "port": 8002,
+  "module": "automation"
+ },
+ "Reminder": {
+  "service": "core",
+  "port": 8002,
+  "module": "automation"
+ },
+ "Additional Salary": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Arrear": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Arrear Salary Slip Detail": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Bulk Salary Structure Assignment": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Employee Benefit Application": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Employee Benefit Application Detail": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Employee Benefit Claim": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Employee Benefit Detail": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Employee Benefit Ledger": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Employee Cost Center": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Employee Incentive": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Employee Other Income": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Employee Tax Exemption Category": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Employee Tax Exemption Declaration": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Employee Tax Exemption Declaration Category": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Employee Tax Exemption Proof Submission": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Employee Tax Exemption Proof Submission Detail": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Employee Tax Exemption Sub Category": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Gratuity": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Gratuity Applicable Component": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Gratuity Rule": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Gratuity Rule Slab": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Income Tax Slab": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Income Tax Slab Other Charges": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Payroll Correction": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Payroll Correction Child": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Payroll Employee Detail": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Payroll Entry": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Payroll Period": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Payroll Period Date": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Payroll Settings": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Retention Bonus": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Salary Component": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Salary Component Account": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Salary Detail": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Salary Slip": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Salary Slip Leave": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Salary Slip Loan": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Salary Slip Timesheet": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Salary Structure": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Salary Structure Assignment": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Salary Withholding": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Salary Withholding Cycle": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Taxable Salary Slab": {
+  "service": "payroll",
+  "port": 8018,
+  "module": "payroll"
+ },
+ "Appointment Letter": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Appointment Letter Template": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Appraisal": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Appraisal Cycle": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Appraisal Goal": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Appraisal KRA": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Appraisal Template": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Appraisal Template Goal": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Appraisee": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Asset Request": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Attendance": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Attendance Request": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Bank Details Change Request": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Compensatory Leave Request": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Department Approver": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Designation Skill": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Earned Leave Schedule": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Employee Advance": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Employee Attendance Tool": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Employee Boarding Activity": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Employee Boarding Document": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Employee Boarding Template": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Employee Checkin": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Employee Document": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Employee Document Type": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Employee Feedback Criteria": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Employee Feedback Rating": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Employee Grade": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Employee Grievance": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Employee Health Insurance": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Employee Onboarding": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Employee Performance Feedback": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Employee Profile Section": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Employee Promotion": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Employee Property History": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Employee Referral": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Employee Request": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Employee Separation": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Employee Skill": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Employee Skill Map": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Employee Training": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Employee Transfer": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Employment Type": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Exit Interview": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Expected Skill Set": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Expense Claim": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Expense Claim Account": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Expense Claim Advance": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Expense Claim Detail": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Expense Claim Type": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Expense Taxes and Charges": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Full and Final Asset": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Full and Final Outstanding Statement": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Full and Final Statement": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Goal": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Grievance Type": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Holiday List Assignment": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "HR Settings": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "HR Telemetry Milestone": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Interest": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Interview": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Interviewer": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Interview Detail": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Interview Feedback": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Interview Type": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Job Applicant": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Job Applicant Source": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Job Offer": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Job Offer Component": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Job Offer Term": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Job Offer Term Template": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Job Opening": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Job Opening Template": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Job Requisition": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "KRA": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Leave Adjustment": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Leave Allocation": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Leave Application": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Leave Block List": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Leave Block List Allow": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Leave Block List Date": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Leave Control Panel": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Leave Encashment": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Leave Ledger Entry": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Leave Period": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Leave Policy": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Leave Policy Assignment": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Leave Policy Detail": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Leave Type": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Offer Term": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Overtime Details": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Overtime Salary Component": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Overtime Slip": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Overtime Type": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Purpose of Travel": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "PWA Notification": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Shift Assignment": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Shift Assignment Tool": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Shift Location": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Shift Request": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Shift Schedule": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Shift Schedule Assignment": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Shift Type": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Skill": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Skill Assessment": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Staffing Plan": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Staffing Plan Detail": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Training Event": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Training Event Employee": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Training Feedback": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Training Program": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Training Result": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Training Result Employee": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Travel Itinerary": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Travel Request": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Travel Request Costing": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Vehicle Log": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Vehicle Service": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ },
+ "Vehicle Service Item": {
+  "service": "hr",
+  "port": 8017,
+  "module": "hr"
+ }
+}

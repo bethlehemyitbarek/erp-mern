@@ -1,0 +1,44 @@
+{
+  "name": "erp-mern",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ERPNext ported to MERN stack — microservices architecture",
+  "workspaces": [
+    "packages/*",
+    "services/*",
+    "tools/*",
+    "frontend"
+  ],
+  "scripts": {
+    "gen:doctypes": "node tools/doctype-gen/index.js",
+    "dev:gateway": "npm run dev -w services/gateway",
+    "dev:identity": "npm run dev -w services/identity",
+    "dev:crm": "npm run dev -w services/crm",
+    "dev:selling": "npm run dev -w services/selling",
+    "dev:buying": "npm run dev -w services/buying",
+    "dev:stock": "npm run dev -w services/stock",
+    "dev:accounts": "npm run dev -w services/accounts",
+    "dev:setup": "npm run dev -w services/setup",
+    "dev:manufacturing": "npm run dev -w services/manufacturing",
+    "dev:projects": "npm run dev -w services/projects",
+    "dev:support": "npm run dev -w services/support",
+    "dev:assets": "npm run dev -w services/assets",
+    "dev:quality": "npm run dev -w services/quality",
+    "dev:hr": "npm run dev -w services/hr",
+    "dev:integrations": "npm run dev -w services/integrations",
+    "dev:frontend": "npm run dev -w frontend",
+    "dev:all": "node tools/dev-all.js",
+    "start:all": "node tools/start-all.js",
+    "docker:up": "docker compose up --build",
+    "gen:docs": "node tools/gen-docs.js",
+    "gen:spec": "node tools/gen-wms-docs.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "docx": "^9.19.0",
+    "mongodb-memory-server": "^12.1.0"
+  },
+  "type": "module"
+}

@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: manufacturing-config
+data:
+  NODE_ENV: production
+  COMPOSE_MODE: "1"
+  GATEWAY_URL: http://gateway:8000
+  MONGO_URI: mongodb://mongo:27017/erp_manufacturing
+  RATE_LIMIT_MAX: "600"

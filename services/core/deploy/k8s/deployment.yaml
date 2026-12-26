@@ -1,0 +1,34 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: core
+  labels: { app: core, tier: erp }
+spec:
+  replicas: 1
+  selector:
+    matchLabels: { app: core }
+  template:
+    metadata:
+      labels: { app: core }
+    spec:
+      containers:
+        - name: core
+          image: erp-core:latest
+          imagePullPolicy: IfNotPresent
+          ports: [{ containerPort: 8002 }]
+          envFrom:
+            - configMapRef: { name: core-config }
+          env:
+            - name: JWT_SECRET
+              valueFrom: { secretKeyRef: { name: erp-secrets, key: jwt-secret } }
+          livenessProbe:
+            httpGet: { path: /health/live, port: 8002 }
+            initialDelaySeconds: 10
+            periodSeconds: 15
+          readinessProbe:
+            httpGet: { path: /health/ready, port: 8002 }
+            initialDelaySeconds: 5
+            periodSeconds: 10
+          resources:
+            requests: { cpu: 100m, memory: 128Mi }
+            limits: { cpu: 500m, memory: 512Mi }

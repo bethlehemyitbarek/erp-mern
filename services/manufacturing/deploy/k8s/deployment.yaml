@@ -1,0 +1,34 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: manufacturing
+  labels: { app: manufacturing, tier: erp }
+spec:
+  replicas: 1
+  selector:
+    matchLabels: { app: manufacturing }
+  template:
+    metadata:
+      labels: { app: manufacturing }
+    spec:
+      containers:
+        - name: manufacturing
+          image: erp-manufacturing:latest
+          imagePullPolicy: IfNotPresent
+          ports: [{ containerPort: 8010 }]
+          envFrom:
+            - configMapRef: { name: manufacturing-config }
+          env:
+            - name: JWT_SECRET
+              valueFrom: { secretKeyRef: { name: erp-secrets, key: jwt-secret } }
+          livenessProbe:
+            httpGet: { path: /health/live, port: 8010 }
+            initialDelaySeconds: 10
+            periodSeconds: 15
+          readinessProbe:
+            httpGet: { path: /health/ready, port: 8010 }
+            initialDelaySeconds: 5
+            periodSeconds: 10
+          resources:
+            requests: { cpu: 100m, memory: 128Mi }
+            limits: { cpu: 500m, memory: 512Mi }

@@ -1,0 +1,64 @@
+x-service: &base-service
+  build:
+    context: .
+    dockerfile: tools/Dockerfile.service
+  environment:
+    MONGO_URI: mongodb://mongo:27017
+    JWT_SECRET: ${JWT_SECRET:-dev-secret-change-me}
+    GATEWAY_URL: http://gateway:8000
+    SERVICE_HOST: gateway
+  depends_on:
+    - mongo
+
+services:
+  mongo:
+    image: mongo:8
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+
+  gateway:
+    <<: *base-service
+    environment:
+      SERVICE_NAME: gateway
+      COMPOSE_MODE: '1'
+      JWT_SECRET: ${JWT_SECRET:-dev-secret-change-me}
+    ports:
+      - "8000:8000"
+    depends_on: [mongo, identity, core, setup, crm, selling, buying, stock,
+      accounts, assets, manufacturing, projects, support, maintenance, quality,
+      portal, integrations, hr, payroll]
+
+  identity:
+    <<: *base-service
+    environment: { SERVICE_NAME: identity, MONGO_URI: mongodb://mongo:27017, JWT_SECRET: ${JWT_SECRET:-dev-secret-change-me}, GATEWAY_URL: http://gateway:8000, ADMIN_PASSWORD: ${ADMIN_PASSWORD:-admin} }
+  core: { <<: *base-service, environment: { SERVICE_NAME: core, MONGO_URI: mongodb://mongo:27017, JWT_SECRET: ${JWT_SECRET:-dev-secret-change-me}, GATEWAY_URL: http://gateway:8000 } }
+  setup: { <<: *base-service, environment: { SERVICE_NAME: setup, MONGO_URI: mongodb://mongo:27017, JWT_SECRET: ${JWT_SECRET:-dev-secret-change-me}, GATEWAY_URL: http://gateway:8000 } }
+  crm: { <<: *base-service, environment: { SERVICE_NAME: crm, MONGO_URI: mongodb://mongo:27017, JWT_SECRET: ${JWT_SECRET:-dev-secret-change-me}, GATEWAY_URL: http://gateway:8000 } }
+  selling: { <<: *base-service, environment: { SERVICE_NAME: selling, MONGO_URI: mongodb://mongo:27017, JWT_SECRET: ${JWT_SECRET:-dev-secret-change-me}, GATEWAY_URL: http://gateway:8000 } }
+  buying: { <<: *base-service, environment: { SERVICE_NAME: buying, MONGO_URI: mongodb://mongo:27017, JWT_SECRET: ${JWT_SECRET:-dev-secret-change-me}, GATEWAY_URL: http://gateway:8000 } }
+  stock: { <<: *base-service, environment: { SERVICE_NAME: stock, MONGO_URI: mongodb://mongo:27017, JWT_SECRET: ${JWT_SECRET:-dev-secret-change-me}, GATEWAY_URL: http://gateway:8000 } }
+  accounts: { <<: *base-service, environment: { SERVICE_NAME: accounts, MONGO_URI: mongodb://mongo:27017, JWT_SECRET: ${JWT_SECRET:-dev-secret-change-me}, GATEWAY_URL: http://gateway:8000 } }
+  assets: { <<: *base-service, environment: { SERVICE_NAME: assets, MONGO_URI: mongodb://mongo:27017, JWT_SECRET: ${JWT_SECRET:-dev-secret-change-me}, GATEWAY_URL: http://gateway:8000 } }
+  manufacturing: { <<: *base-service, environment: { SERVICE_NAME: manufacturing, MONGO_URI: mongodb://mongo:27017, JWT_SECRET: ${JWT_SECRET:-dev-secret-change-me}, GATEWAY_URL: http://gateway:8000 } }
+  projects: { <<: *base-service, environment: { SERVICE_NAME: projects, MONGO_URI: mongodb://mongo:27017, JWT_SECRET: ${JWT_SECRET:-dev-secret-change-me}, GATEWAY_URL: http://gateway:8000 } }
+  support: { <<: *base-service, environment: { SERVICE_NAME: support, MONGO_URI: mongodb://mongo:27017, JWT_SECRET: ${JWT_SECRET:-dev-secret-change-me}, GATEWAY_URL: http://gateway:8000 } }
+  maintenance: { <<: *base-service, environment: { SERVICE_NAME: maintenance, MONGO_URI: mongodb://mongo:27017, JWT_SECRET: ${JWT_SECRET:-dev-secret-change-me}, GATEWAY_URL: http://gateway:8000 } }
+  quality: { <<: *base-service, environment: { SERVICE_NAME: quality, MONGO_URI: mongodb://mongo:27017, JWT_SECRET: ${JWT_SECRET:-dev-secret-change-me}, GATEWAY_URL: http://gateway:8000 } }
+  portal: { <<: *base-service, environment: { SERVICE_NAME: portal, MONGO_URI: mongodb://mongo:27017, JWT_SECRET: ${JWT_SECRET:-dev-secret-change-me}, GATEWAY_URL: http://gateway:8000 } }
+  integrations: { <<: *base-service, environment: { SERVICE_NAME: integrations, MONGO_URI: mongodb://mongo:27017, JWT_SECRET: ${JWT_SECRET:-dev-secret-change-me}, GATEWAY_URL: http://gateway:8000 } }
+  hr: { <<: *base-service, environment: { SERVICE_NAME: hr, MONGO_URI: mongodb://mongo:27017, JWT_SECRET: ${JWT_SECRET:-dev-secret-change-me}, GATEWAY_URL: http://gateway:8000 } }
+  payroll: { <<: *base-service, environment: { SERVICE_NAME: payroll, MONGO_URI: mongodb://mongo:27017, JWT_SECRET: ${JWT_SECRET:-dev-secret-change-me}, GATEWAY_URL: http://gateway:8000 } }
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: ../tools/Dockerfile.frontend
+    ports:
+      - "5173:80"
+    depends_on: [gateway]
+
+volumes:
+  mongo-data:

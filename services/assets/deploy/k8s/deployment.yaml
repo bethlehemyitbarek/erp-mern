@@ -1,0 +1,34 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: assets
+  labels: { app: assets, tier: erp }
+spec:
+  replicas: 1
+  selector:
+    matchLabels: { app: assets }
+  template:
+    metadata:
+      labels: { app: assets }
+    spec:
+      containers:
+        - name: assets
+          image: erp-assets:latest
+          imagePullPolicy: IfNotPresent
+          ports: [{ containerPort: 8009 }]
+          envFrom:
+            - configMapRef: { name: assets-config }
+          env:
+            - name: JWT_SECRET
+              valueFrom: { secretKeyRef: { name: erp-secrets, key: jwt-secret } }
+          livenessProbe:
+            httpGet: { path: /health/live, port: 8009 }
+            initialDelaySeconds: 10
+            periodSeconds: 15
+          readinessProbe:
+            httpGet: { path: /health/ready, port: 8009 }
+            initialDelaySeconds: 5
+            periodSeconds: 10
+          resources:
+            requests: { cpu: 100m, memory: 128Mi }
+            limits: { cpu: 500m, memory: 512Mi }
