@@ -5,7 +5,7 @@
 - **Name:** Bethlehem Yitbarek
 - **Email:** bethlehemyitbarek@gmail.com
 - **Affiliation:** Independent Researcher
-- **ORCID:** *(paste your iD here after registering)*
+- **ORCID:** https://orcid.org/0009-0005-4064-4497
 - **GitHub:** https://github.com/bethlehemyitbarek
 
 ## Work metadata

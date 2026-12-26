@@ -3,7 +3,7 @@
 **Bethlehem Yitbarek**
 
 Independent Researcher — Addis Ababa, Ethiopia
-ORCID: *[insert ORCID iD after registering at orcid.org]*
+ORCID: https://orcid.org/0009-0005-4064-4497
 Correspondence: bethlehemyitbarek@gmail.com
 
 **Date:** December 2026
